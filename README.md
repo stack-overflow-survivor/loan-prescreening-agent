@@ -1,17 +1,3 @@
----
-title: Loan Application Pre-Screening Agent
-emoji: 🏦
-colorFrom: green
-colorTo: blue
-sdk: gradio
-sdk_version: 5.9.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: AI loan pre-screening with automated underwriting decisions
-python_version: "3.10"
----
-
 # Loan Prescreening Agent
 
 Screens loan applications with credit checks and risk scoring and routes borderline cases to underwriters.
